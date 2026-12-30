@@ -1,0 +1,11 @@
+{
+  "name": "webview-video-fullscreen",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mini Program web-view video fullscreen API compatibility test demo.",
+  "license": "MIT",
+  "scripts": {
+    "build": "rm -rf dist && cp -R src dist"
+  }
+}
